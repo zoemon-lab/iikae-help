@@ -1,0 +1,27 @@
+{
+  "name": "イイカエヘルプ｜保護者向け文書の中国語・英語版の下書き",
+  "short_name": "イイカエヘルプ",
+  "description": "ひな形（3言語・手で訳した文）：持ち物のお知らせ／個人面談・三者面談のお知らせ／臨時休校／提出のお願い（締め切り）／健康診断／行事（運動会・遠足など）のお知らせ／欠席・遅刻の連絡のしかた／給食・集金／授業参観・懇談会／長期休みの生活。空らん",
+  "id": "/iikae-help/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0891b2",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
